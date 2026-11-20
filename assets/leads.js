@@ -1,7 +1,7 @@
 /* Math Wrath: lead capture + analytics. One file, loaded on every page.
    SETUP (see setup/SETUP.md): paste your IDs / URL into the three constants below. */
-const LEADS_ENDPOINT = "";            // Google Apps Script web app URL (…/exec). Empty = leads are not sent anywhere.
-const GA4_ID = "G-XXXXXXXXXX";        // Google Analytics 4 Measurement ID
+const LEADS_ENDPOINT = "https://script.google.com/macros/s/AKfycbziengdPzSIEGN3oqzUaJaqRgYwCAthhogjBUlc-Nsmcz_Xj9YXN1suVqNTuH29XseL/exec";            // Google Apps Script web app URL (…/exec). Empty = leads are not sent anywhere.
+const GA4_ID = "G-9YBXJ2QXWZ";        // Google Analytics 4 Measurement ID
 const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
 
 (() => {
