@@ -43,4 +43,32 @@
       if (nm) nm.checked = false;
     });
   });
+  /* light / dark theme toggle (initial theme is set by the inline <head> script) */
+  const root = document.documentElement;
+  const tt = document.getElementById("tt");
+  const mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+  const stored = () => { try { return localStorage.getItem("mw-theme"); } catch (e) { return null; } };
+  const apply = (mode) => {
+    root.setAttribute("data-theme", mode);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", mode === "light" ? "#F6F5EE" : "#0E0E10");
+    if (tt) {
+      const label = mode === "light" ? "Switch to dark mode" : "Switch to light mode";
+      tt.setAttribute("aria-label", label);
+      tt.setAttribute("title", label);
+    }
+  };
+  apply(root.getAttribute("data-theme") === "light" ? "light" : "dark");
+  if (tt) {
+    tt.addEventListener("click", () => {
+      const mode = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+      apply(mode);
+      try { localStorage.setItem("mw-theme", mode); } catch (e) {}
+      if (window.MW && window.MW.track) window.MW.track("theme_toggle", { mode });
+    });
+  }
+  if (mq) {
+    const onSys = (e) => { const s = stored(); if (s !== "light" && s !== "dark") apply(e.matches ? "light" : "dark"); };
+    if (mq.addEventListener) mq.addEventListener("change", onSys); else if (mq.addListener) mq.addListener(onSys);
+  }
 })();
