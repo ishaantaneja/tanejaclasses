@@ -42,7 +42,7 @@
       "15–20 minutes, Class 1–12, IIT JEE and Olympiad, any board. Get your score and the topics to work on.",
       "Take the Diagnostic Test", "free-maths-diagnostic-test/"));
     opts.push(opt("notes", "Free Notes <span class=\"nw\">NEW</span>",
-      "Class 10 and Class 12 maths formula sheets, plus JEE and IOQM starter lists. Printable PDFs.",
+      "Free maths notes for Class 1 to 12, JEE and Olympiad. Printable PDFs for all boards.",
       "Get the free notes", "free-maths-notes/", "cy"));
     if (!onSchol) opts.push(opt("scholarship", "Scholarship Test #1",
       "<strong>Walk in on Saturday 5 December 2026, 8 AM–8 PM</strong> at our Raja Park centre. Score 96% or more for a free first month, or 60% and above for 15–70% off. Offline batches only, first month only.",

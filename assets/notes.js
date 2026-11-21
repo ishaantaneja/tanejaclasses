@@ -9,6 +9,14 @@
   Array.from(form.elements.pack.options).forEach((o) => { if (o.value) NAMES[o.value] = o.textContent; });
   let sent = false;
 
+  // choosing a class picks that class's pack, unless the visitor has already picked a pack themselves
+  let packTouched = false;
+  form.elements.pack.addEventListener("change", () => { packTouched = true; }); // setting .value in code fires no change event
+  form.elements.grade.addEventListener("change", () => {
+    const k = "class-" + form.elements.grade.value;
+    if (!packTouched && NAMES[k]) form.elements.pack.value = k;
+  });
+
   const reveal = (pack) => {
     const done = D.getElementById("nt-done");
     D.getElementById("nt-reg").hidden = true;

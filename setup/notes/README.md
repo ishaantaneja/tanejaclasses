@@ -1,6 +1,6 @@
 # Free notes PDFs (assets/notes/)
 
-The four PDFs on /free-maths-notes/ are generated from `content.js`.
+The 15 PDFs on /free-maths-notes/ are generated from `content.js` (Class 10, Class 12, JEE, IOQM), which also pulls in `content-primary.js` (Classes 1–5), `content-middle.js` (Classes 6, 7, 8, 9, 11) and `content-rmo.js` (RMO & INMO). After adding a pack, also add its card, pack option and download link to free-maths-notes/index.html.
 
     mkdir -p /tmp/notesbuild && cd /tmp/notesbuild && npm init -y && npm i katex@0.16
     cd <repo>/setup/notes

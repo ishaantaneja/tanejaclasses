@@ -323,4 +323,4 @@ module.exports = [
     ]}
   ]
 }
-];
+].concat(require("./content-primary.js"), require("./content-middle.js"), require("./content-rmo.js"));
