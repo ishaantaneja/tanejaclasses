@@ -738,3 +738,10 @@ html[data-theme="light"] .btn.wa,html[data-theme="light"] .dt-cta .btn.dt-wa{col
 @media(max-width:860px){.st-facts{grid-template-columns:1fr}}
 @media(max-width:600px){.st-wrap .dt-card{padding:22px 18px}}
 html[data-theme="light"] .st-only{color:#8C3A04}
+.ro-wrap{padding-top:0}
+.dt-form textarea{font:inherit;font-size:16px;color:var(--text);background:var(--bg-2);border:2px solid var(--line-2);border-radius:10px;padding:11px 12px;width:100%;resize:vertical}
+.dt-form textarea:focus{outline:none;border-color:var(--acid-t)}
+.dt-form textarea[aria-invalid=true]{border-color:var(--pink)}
+html[data-theme="light"] .dt-form textarea{background:var(--card)}
+html[data-theme="light"] .dt-form textarea::placeholder{color:#6E6E68}
+html[data-theme="light"] .dt-form textarea:focus{box-shadow:0 0 0 3px rgba(182,255,26,.6)}
