@@ -718,3 +718,23 @@ html[data-theme="light"] footer{--nav-bg:transparent;--line:#2A2A2E;--muted:#A8A
 html[data-theme="light"] .was{opacity:1;color:var(--muted)}
 html[data-theme="light"] [style*="color:#b45309"]{color:#8C3A04!important}
 html[data-theme="light"] .btn.wa,html[data-theme="light"] .dt-cta .btn.dt-wa{color:var(--ink)}
+
+/* scholarship test page (/scholarship-test/) */
+.st-date{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(26px,4vw,36px);letter-spacing:.04em;color:var(--text);margin-left:auto;margin-right:auto}
+.st-time-row{margin:10px 0 0}
+.st-pill{display:inline-block;font-family:Bangers,cursive;font-size:20px;letter-spacing:.05em;color:var(--ink);background:var(--acid);border:2px solid var(--ink);border-radius:999px;padding:5px 16px;box-shadow:3px 3px 0 var(--pink);transform:rotate(-2deg)}
+.st-wrap{max-width:1000px}
+.st-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.st-facts .dt-card{padding:24px 24px}
+.st-h{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.03em;color:var(--text);margin:4px 0 10px;line-height:1.05}
+.st-facts p{font-size:16px;margin:0 0 8px}
+.st-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.st-btns .btn{margin:0;font-size:15px;padding:10px 18px}
+.st-only{display:inline-block;margin:6px 0 14px;padding:6px 14px;border-radius:999px;background:rgba(245,158,11,.15);color:#F5B547;font-weight:700}
+.st-done h2{font-size:clamp(26px,3.6vw,38px)}
+.st-done p{font-size:17px}
+#st-form .btn{cursor:pointer;font:inherit;font-size:16px;font-weight:700}
+#st-form .btn:disabled{opacity:.5;cursor:default}
+@media(max-width:860px){.st-facts{grid-template-columns:1fr}}
+@media(max-width:600px){.st-wrap .dt-card{padding:22px 18px}}
+html[data-theme="light"] .st-only{color:#8C3A04}
