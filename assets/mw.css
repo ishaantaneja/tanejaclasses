@@ -821,3 +821,15 @@ html[data-theme="light"] .nt-strip{border-color:var(--ink)}
 .mw-pop-o .nw{vertical-align:4px}
 html[data-theme="light"] .mw-pop-o{border-color:var(--ink)}
 @media(max-width:700px){.mw-pop-o{padding:12px 14px}.mw-pop-o p{font-size:14px}}
+/* floating Diagnostic Test + Free Notes: separate on desktop, one joined pill on phones (both still one tap) */
+.fl-dock{display:contents}
+@media(max-width:700px){
+  .fl-dock{position:fixed;right:80px;bottom:calc(95px + env(safe-area-inset-bottom));z-index:11;display:flex;border-radius:999px;box-shadow:3px 3px 0 var(--pink),0 10px 24px rgba(0,0,0,.35);transform:rotate(-2deg)}
+  .fl-dock .ft-float,.fl-dock .nt-float,.fl-dock .ft-float ~ .nt-float{position:static;transform:none;box-shadow:none;height:40px;font-size:16px;padding:0 11px}
+  .fl-dock .ft-float{border-radius:999px 0 0 999px;border-right-width:1px}
+  .fl-dock .nt-float{border-radius:0 999px 999px 0;border-left-width:1px}
+  .fl-dock > a:only-child{border-radius:999px;border-width:2px}
+  .fl-dock a:hover{transform:none}
+}
+html[data-theme="light"] .fl-dock{box-shadow:3px 3px 0 var(--pink),0 10px 22px rgba(20,20,20,.18)}
+@media(min-width:701px){html[data-theme="light"] .fl-dock{box-shadow:none}}
