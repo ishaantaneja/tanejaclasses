@@ -95,6 +95,8 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
       MW.track("call_click", { link_text: text });
     } else if (a.hasAttribute("download") || /\.(pdf|docx?|xlsx?|pptx?|zip)(\?|#|$)/i.test(href)) {
       MW.track("file_download", { file_url: href, link_text: text });
+    } else if (a.classList.contains("nt-float") || a.classList.contains("nav-notes") || a.classList.contains("nt-strip")) {
+      MW.track("notes_click", { link_text: text, placement: a.className });
     } else if (a.classList.contains("ft-float") || a.dataset.ev === "free_test") {
       MW.track("free_test_click", { link_text: text });
     }

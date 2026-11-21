@@ -771,11 +771,49 @@ html[data-theme="light"] .dt-form textarea:focus{box-shadow:0 0 0 3px rgba(182,2
   font-size:28px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 3px
 }
 .mw-pop-x:hover,.mw-pop-x:focus-visible{border-color:var(--acid-t);color:var(--acid-t);outline:none;box-shadow:2px 2px 0 var(--pink)}
-.mw-pop-st{margin-top:22px;padding:18px;border:2px dashed var(--line-2);border-radius:14px;background:var(--bg-2)}
-.mw-pop-st p{font-size:15px;margin:12px 0 0;max-width:none}
-.mw-pop-st .btn{margin-top:14px}
 .mw-pop-no{display:block;margin:16px auto 0;appearance:none;background:none;border:0;color:var(--muted);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:8px}
 .mw-pop-no:hover{color:var(--text)}
 @media(max-width:700px){.mw-pop h2{font-size:28px}}
 html[data-theme="light"] .mw-pop-x{background:var(--card);border-color:var(--ink)}
-html[data-theme="light"] .mw-pop-st{border-color:var(--ink)}
+
+/* Free Notes: nav link, floating button, home strip */
+nav a.nav-notes{color:var(--acid-t);font-weight:700;opacity:1;white-space:nowrap}
+nav a.nav-notes:hover{color:var(--pink)}
+.nw{display:inline-block;margin-left:3px;padding:2px 5px 1px;border-radius:5px;background:var(--acid);color:var(--ink);font-family:Inter,sans-serif;font-size:9px;font-weight:800;letter-spacing:.06em;line-height:1.2;vertical-align:2px;transform:rotate(-6deg);border:1.5px solid var(--ink)}
+@media(min-width:861px) and (max-width:1120px){nav .l a{margin-left:12px}nav .bar{font-size:13.5px}}
+@media(min-width:861px) and (max-width:1000px){nav .l a{margin-left:9px}nav .bar{font-size:13px;padding-left:16px;padding-right:16px}.tt{margin-left:10px}.brand b{font-size:21px}}
+.nt-float{
+  position:fixed;right:92px;bottom:30px;z-index:11;height:42px;display:inline-flex;align-items:center;gap:6px;
+  padding:0 16px;border-radius:999px;background:var(--cyan);color:var(--ink);text-decoration:none;
+  font-family:Bangers,cursive;font-size:19px;letter-spacing:.05em;line-height:1;
+  border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink),0 10px 24px rgba(0,0,0,.4);
+  transform:rotate(2deg);transition:transform .15s,box-shadow .15s
+}
+.ft-float ~ .nt-float{bottom:84px}
+.nt-float:hover{transform:rotate(4deg) scale(1.05)}
+.nt-float:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+.nt-float i{font-style:normal;font-family:Inter,sans-serif;font-weight:800;font-size:14px}
+@media(max-width:700px){
+  .nt-float{right:80px;bottom:calc(95px + env(safe-area-inset-bottom));height:40px;font-size:17px;padding:0 13px}
+  .ft-float ~ .nt-float{bottom:calc(145px + env(safe-area-inset-bottom))}
+  body.dt-busy .nt-float{display:none}
+}
+@media print{.nt-float{display:none}}
+html[data-theme="light"] .nt-float{box-shadow:3px 3px 0 var(--ink),0 10px 22px rgba(20,20,20,.18)}
+.nt-strip{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:20px;padding:9px 16px;border-radius:14px;
+  background:var(--card);border:2px dashed var(--acid);color:var(--text);text-decoration:none;font-size:15px;line-height:1.35;max-width:100%}
+.nt-strip b{color:var(--acid-t)}
+.nt-strip i{font-style:normal;font-weight:800;color:var(--acid-t)}
+.nt-strip:hover{border-style:solid;box-shadow:3px 3px 0 var(--pink)}
+.nt-strip .nw{margin-left:0;font-size:10px}
+html[data-theme="light"] .nt-strip{border-color:var(--ink)}
+/* pop-up: three offers */
+.mw-pop h2{margin-bottom:4px}
+.mw-pop-o{margin-top:12px;padding:14px 16px;border:2px solid var(--line-2);border-radius:14px;background:var(--bg-2)}
+.mw-pop-o h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.03em;color:var(--text);margin:0;line-height:1.1}
+.mw-pop-o p{font-size:14.5px;margin:4px 0 0;max-width:none;color:var(--soft)}
+.mw-pop .mw-pop-o .btn{margin:10px 0 0;font-size:15px;padding:9px 16px}
+.mw-pop .btn.cy{background:var(--cyan);box-shadow:3px 3px 0 var(--ink)}
+.mw-pop-o .nw{vertical-align:4px}
+html[data-theme="light"] .mw-pop-o{border-color:var(--ink)}
+@media(max-width:700px){.mw-pop-o{padding:12px 14px}.mw-pop-o p{font-size:14px}}
