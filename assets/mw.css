@@ -745,3 +745,37 @@ html[data-theme="light"] .st-only{color:#8C3A04}
 html[data-theme="light"] .dt-form textarea{background:var(--card)}
 html[data-theme="light"] .dt-form textarea::placeholder{color:#6E6E68}
 html[data-theme="light"] .dt-form textarea:focus{box-shadow:0 0 0 3px rgba(182,255,26,.6)}
+
+/* free notes page (/free-maths-notes/) */
+.nt-packs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:6px}
+.nt-pack{padding:24px}
+.nt-pack p{font-size:16px;margin:0}
+.nt-dl{list-style:none;padding:0;margin:18px 0 6px;display:grid;gap:10px}
+.nt-dl .btn{margin:0;display:block;text-align:left;font-size:16px;padding:12px 18px}
+.nt-dl .btn span{font-weight:500;color:var(--muted);font-size:14px}
+.nt-dl li.pick .btn{background:var(--acid);color:var(--ink);border-color:var(--ink);box-shadow:3px 3px 0 var(--pink)}
+.nt-dl li.pick .btn span{color:var(--ink)}
+#nt-form .btn{cursor:pointer;font:inherit;font-size:16px;font-weight:700}
+#nt-form .btn:disabled{opacity:.5;cursor:default}
+#nt-done h2{font-size:clamp(26px,3.6vw,38px)}
+@media(max-width:700px){.nt-packs{grid-template-columns:1fr}}
+
+/* pop-up (assets/popup.js) */
+.mw-pop{width:min(520px,calc(100vw - 24px));text-align:left;position:relative}
+.mw-pop h2{font-size:clamp(28px,5vw,38px);padding-right:48px;margin-top:4px}
+.mw-pop .mw-sub{font-size:16px}
+.mw-pop .btn{margin:18px 0 0}
+.mw-pop-x{
+  position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;cursor:pointer;
+  appearance:none;background:var(--bg-2);color:var(--text);border:2px solid var(--line-2);
+  font-size:28px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 3px
+}
+.mw-pop-x:hover,.mw-pop-x:focus-visible{border-color:var(--acid-t);color:var(--acid-t);outline:none;box-shadow:2px 2px 0 var(--pink)}
+.mw-pop-st{margin-top:22px;padding:18px;border:2px dashed var(--line-2);border-radius:14px;background:var(--bg-2)}
+.mw-pop-st p{font-size:15px;margin:12px 0 0;max-width:none}
+.mw-pop-st .btn{margin-top:14px}
+.mw-pop-no{display:block;margin:16px auto 0;appearance:none;background:none;border:0;color:var(--muted);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:8px}
+.mw-pop-no:hover{color:var(--text)}
+@media(max-width:700px){.mw-pop h2{font-size:28px}}
+html[data-theme="light"] .mw-pop-x{background:var(--card);border-color:var(--ink)}
+html[data-theme="light"] .mw-pop-st{border-color:var(--ink)}
