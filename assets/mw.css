@@ -849,13 +849,9 @@ html[data-theme="light"] .fl-dock{box-shadow:3px 3px 0 var(--pink),0 10px 22px r
 .yt-play:after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--ink)}
 .yt-fc:hover .yt-play,.yt-fc:focus-visible .yt-play{transform:scale(1.08)}
 .yt-fc:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-.yt-list{margin-top:26px}
-.yt-pl{display:flex;align-items:center;gap:18px;padding:18px 22px;background:var(--bg-2);border-color:var(--acid);box-shadow:6px 6px 0 var(--cyan)}
-.yt-pl .yt-play{position:relative;left:auto;top:auto;margin:0;flex:0 0 auto;width:56px;height:56px}
-.yt-pl .yt-play:after{left:21px;top:16px;border-width:11px 0 11px 18px}
-.yt-pl-t b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:28px;letter-spacing:.03em;color:var(--text);line-height:1.05}
-.yt-pl-t span{font-size:15px;color:var(--muted)}
-.yt-list .yt-frame{aspect-ratio:16/9}
+.yt-more{margin-top:34px}
+.yt-more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;align-items:start}
+.yt-more .yt-916{max-width:240px}
 .yt-sub{margin-top:26px}
 @media(max-width:700px){
   .yt-grid{grid-template-columns:1fr;gap:26px}
