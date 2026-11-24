@@ -100,11 +100,14 @@ nav b{font-weight:600}
   font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;white-space:nowrap;
   letter-spacing:.08em;color:var(--text);font-size:24px
 }
+.brand-by{font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+nav a.brand:hover .brand-by{color:var(--text)}
 nav a.brand{margin-left:0;opacity:1}
 nav a.brand:hover b{color:var(--acid-t)}
 @media(max-width:400px){
   .brand{gap:8px}
   .brand b{font-size:20px}
+  .brand-by{font-size:10px}
   .brand picture,.brand img{width:46px;height:46px}
 }
 
@@ -272,6 +275,8 @@ h3.sub{font-size:28px;letter-spacing:.03em;margin:48px 0 6px;color:var(--text)}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:48px 22px;border-top:2px solid var(--acid);background:var(--foot-bg)}
 footer .fbrand{margin:8px auto 10px;display:flex;flex-direction:column;align-items:center;gap:2px}
 footer .fbrand img,footer .fbrand picture{display:block;width:140px;height:auto}
+footer .fbrand-name{margin-top:6px;font-size:14px;font-weight:600;color:var(--foot-dim);letter-spacing:.02em}
+footer .fbrand-name b{font-size:22px;letter-spacing:.06em;color:#F3F3EE;margin-right:2px}
 footer .faddr{font-style:normal;color:var(--soft);font-size:14px;line-height:1.55;margin:0 auto 12px;max-width:560px}
 footer .faddr .landmark{display:block;font-size:12.5px;color:var(--foot-dim);margin-top:2px}
 footer .fseo{font-size:12.5px;color:var(--foot-dim);margin:0 auto 8px;max-width:640px;line-height:1.45}
@@ -786,6 +791,8 @@ nav a.nav-notes:hover{color:var(--pink)}
 .nw{display:inline-block;margin-left:3px;padding:2px 5px 1px;border-radius:5px;background:var(--acid);color:var(--ink);font-family:Inter,sans-serif;font-size:9px;font-weight:800;letter-spacing:.06em;line-height:1.2;vertical-align:2px;transform:rotate(-6deg);border:1.5px solid var(--ink)}
 @media(min-width:861px) and (max-width:1120px){nav .l a{margin-left:12px}nav .bar{font-size:13.5px}}
 @media(min-width:861px) and (max-width:1000px){nav .l a{margin-left:9px}nav .bar{font-size:13px;padding-left:16px;padding-right:16px}.tt{margin-left:10px}.brand b{font-size:21px}}
+@media(min-width:861px) and (max-width:1000px){.brand-by{font-size:10px;letter-spacing:.02em}}
+@media(min-width:861px) and (max-width:920px){nav .l a{margin-left:6px}.tt{margin-left:8px}}
 .nt-float{
   position:fixed;right:92px;bottom:30px;z-index:11;height:42px;display:inline-flex;align-items:center;gap:6px;
   padding:0 16px;border-radius:999px;background:var(--cyan);color:var(--ink);text-decoration:none;

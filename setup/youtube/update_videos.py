@@ -298,8 +298,8 @@ def ld(d):
     for v in d["top"] + d["shorts"]:
         s = v["type"] == "short"
         g.append({"@type": "VideoObject", "name": v["title"],
-                  "description": (f"A YouTube Short from Math Wrath: {v['title']}" if s
-                                  else f"{v['title']}. A free maths lesson from Math Wrath, Raja Park, Jaipur."),
+                  "description": (f"A YouTube Short from Math Wrath by Ishaan Taneja: {v['title']}" if s
+                                  else f"{v['title']}. A free maths lesson from Math Wrath by Ishaan Taneja, Raja Park, Jaipur."),
                   "thumbnailUrl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "uploadDate": v["published"],
                   "contentUrl": f"{YT}/shorts/{v['id']}" if s else f"{YT}/watch?v={v['id']}",
                   "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",
