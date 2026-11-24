@@ -1,4 +1,4 @@
-/* Math Wrath free notes: Classes 1-5 ("Maths Facts & Methods"). Same format as content.js. */
+/* Taneja Classes free notes: Classes 1-5 ("Maths Facts & Methods"). Same format as content.js. */
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 // multiplication table block, computed (not typed) so every product is right
 const times = (from, to) => ({

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the Math Wrath YouTube section from the channel (no API key needed).
+"""Rebuild the Taneja Classes YouTube section (the channel itself may still be named Math Wrath) from the channel (no API key needed).
 
 One run does everything:
   1. reads the channel feed, the Videos/Shorts/Playlists tabs and each playlist's feed;
@@ -298,8 +298,8 @@ def ld(d):
     for v in d["top"] + d["shorts"]:
         s = v["type"] == "short"
         g.append({"@type": "VideoObject", "name": v["title"],
-                  "description": (f"A YouTube Short from Math Wrath by Ishaan Taneja: {v['title']}" if s
-                                  else f"{v['title']}. A free maths lesson from Math Wrath by Ishaan Taneja, Raja Park, Jaipur."),
+                  "description": (f"A YouTube Short from Taneja Classes: {v['title']}" if s
+                                  else f"{v['title']}. A free maths lesson from Taneja Classes, Raja Park, Jaipur."),
                   "thumbnailUrl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", "uploadDate": v["published"],
                   "contentUrl": f"{YT}/shorts/{v['id']}" if s else f"{YT}/watch?v={v['id']}",
                   "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",

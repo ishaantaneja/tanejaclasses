@@ -6,7 +6,6 @@ const packs = require("./content.js");
 const out = process.argv[2] || "out";
 fs.mkdirSync(out, { recursive: true });
 const katexCss = require.resolve("katex/dist/katex.min.css");
-const logo = path.resolve(__dirname, "../../assets/logo-emblem-192.png");
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const tex = (s) => {
   // $$..$$ display, $..$ inline; everything else is escaped text
@@ -21,7 +20,7 @@ const css = `
 *{box-sizing:border-box}
 body{font-family:Inter,"Noto Sans",sans-serif;color:#141414;font-size:10pt;line-height:1.38;margin:0}
 .hd{background:#0E0E10;color:#F3F3EE;border-radius:10px;padding:12px 16px;display:flex;align-items:center;gap:14px;border-bottom:5px solid #B6FF1A}
-.hd img{width:54px;height:54px}
+.hd .tc{flex:0 0 54px;height:54px;border-radius:12px;background:#B6FF1A;color:#0E0E10;font-family:"Bebas Neue",sans-serif;font-size:30pt;line-height:1;display:flex;align-items:center;justify-content:center;padding-top:3px;box-sizing:border-box;box-shadow:3px 3px 0 #FF3D8A}
 .hd .bn{font-family:"Bebas Neue",sans-serif;font-size:15pt;letter-spacing:.12em;color:#B6FF1A;line-height:1}
 .hd h1{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:28pt;letter-spacing:.03em;margin:2px 0 0;line-height:1}
 .hd p{margin:3px 0 0;font-size:9pt;color:#C8C8C0}
@@ -62,9 +61,9 @@ for (const p of packs) {
     if (wide) { flush(); body += h; } else run += h;
   }
   flush();
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(p.title)} | Math Wrath</title>
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(p.title)} | Taneja Classes</title>
 <link rel="stylesheet" href="file://${katexCss}"><style>${css}</style></head><body>
-<div class="hd"><img src="file://${logo}" alt=""><div><div class="bn">Math Wrath · Free notes</div><h1>${esc(p.title)}</h1><p>${esc(p.sub)}</p></div></div>
+<div class="hd"><div class="tc">TC</div><div><div class="bn">Taneja Classes · Free notes</div><h1>${esc(p.title)}</h1><p>${esc(p.sub)}</p></div></div>
 ${p.note ? `<p class="note">${tex(p.note)}</p>` : ""}
 ${body}
 </body></html>`;

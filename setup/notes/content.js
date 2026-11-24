@@ -1,4 +1,4 @@
-/* Math Wrath free notes: source content. Text uses $...$ for inline maths and $$...$$ for display maths (KaTeX).
+/* Taneja Classes free notes: source content. Text uses $...$ for inline maths and $$...$$ for display maths (KaTeX).
    Each item is [label, body]. Build: see setup/notes/README.md. */
 module.exports = [
 {

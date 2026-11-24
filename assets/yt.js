@@ -1,4 +1,4 @@
-/* Math Wrath YouTube section: click-to-load facades (no YouTube code until a visitor presses play)
+/* Taneja Classes YouTube section: click-to-load facades (no YouTube code until a visitor presses play)
    and click tracking. The section's HTML (top videos, top Shorts, playlists) is generated from
    assets/videos.json by setup/youtube/update_videos.py, so it works without JavaScript too.
    Needs assets/leads.js for MW.track. */

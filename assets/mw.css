@@ -1,4 +1,4 @@
-/* Math Wrath — shared styles */
+/* Taneja Classes — shared styles */
 :root{
   --bg:#0E0E10;
   --bg-2:#141416;
@@ -94,13 +94,14 @@ nav b{font-weight:600}
   color:var(--text);text-decoration:none;min-width:0;opacity:1
 }
 .brand:hover{opacity:1;color:var(--acid-t)}
-.brand picture,.brand img{display:block;width:52px;height:52px;flex-shrink:0}
+.tc-badge{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:42px;height:42px;border-radius:10px;background:var(--acid);color:var(--ink);font-family:"Bebas Neue",Impact,sans-serif;font-size:27px;line-height:1;letter-spacing:.02em;padding-top:3px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--pink);transform:rotate(-3deg)}
+.tc-badge-lg{display:flex;width:96px;height:96px;border-radius:22px;font-size:62px;padding-top:6px;margin:0 auto 18px;box-shadow:6px 6px 0 var(--pink)}
 .brand-lockup{display:flex;flex-direction:column;justify-content:center;gap:1px;min-width:0;line-height:1.1}
 .brand b{
   font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;white-space:nowrap;
   letter-spacing:.08em;color:var(--text);font-size:24px
 }
-.brand-by{font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.brand-by{font-size:11px;font-weight:600;letter-spacing:.03em;color:var(--muted);white-space:nowrap}
 nav a.brand:hover .brand-by{color:var(--text)}
 nav a.brand{margin-left:0;opacity:1}
 nav a.brand:hover b{color:var(--acid-t)}
@@ -108,7 +109,7 @@ nav a.brand:hover b{color:var(--acid-t)}
   .brand{gap:8px}
   .brand b{font-size:20px}
   .brand-by{font-size:10px}
-  .brand picture,.brand img{width:46px;height:46px}
+  .tc-badge{width:38px;height:38px;font-size:24px}
 }
 
 section{max-width:1100px;margin:auto;padding:90px 22px}
@@ -274,9 +275,8 @@ h3.sub{font-size:28px;letter-spacing:.03em;margin:48px 0 6px;color:var(--text)}
 
 footer{text-align:center;color:var(--muted);font-size:13px;padding:48px 22px;border-top:2px solid var(--acid);background:var(--foot-bg)}
 footer .fbrand{margin:8px auto 10px;display:flex;flex-direction:column;align-items:center;gap:2px}
-footer .fbrand img,footer .fbrand picture{display:block;width:140px;height:auto}
-footer .fbrand-name{margin-top:6px;font-size:14px;font-weight:600;color:var(--foot-dim);letter-spacing:.02em}
-footer .fbrand-name b{font-size:22px;letter-spacing:.06em;color:#F3F3EE;margin-right:2px}
+footer .fbrand-word{font-family:"Bebas Neue",Impact,sans-serif;font-size:40px;line-height:1;letter-spacing:.05em;color:#F3F3EE}
+footer .fbrand-led{font-size:13px;font-weight:600;color:var(--foot-dim);letter-spacing:.03em}
 footer .faddr{font-style:normal;color:var(--soft);font-size:14px;line-height:1.55;margin:0 auto 12px;max-width:560px}
 footer .faddr .landmark{display:block;font-size:12.5px;color:var(--foot-dim);margin-top:2px}
 footer .fseo{font-size:12.5px;color:var(--foot-dim);margin:0 auto 8px;max-width:640px;line-height:1.45}
@@ -304,16 +304,24 @@ footer .flink a:hover{text-decoration:underline;color:var(--cyan-t)}
 .save{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;font-size:.72em;font-weight:700;background:rgba(182,255,26,.18);color:var(--acid-t);white-space:nowrap}
 
 .hero-lockup{margin:0 auto;display:flex;flex-direction:column;align-items:center;position:relative}
-.hero-logo{width:min(420px,86vw);height:auto;display:block;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.tc-hero{display:grid;justify-items:center;text-align:center;padding:34px 40px 30px;border-radius:28px;background:var(--card);border:2px solid var(--line);box-shadow:10px 10px 0 var(--pink);transform:rotate(-2deg)}
+.tc-hero .tc-badge{width:84px;height:84px;border-radius:20px;font-size:56px;padding-top:6px;margin-bottom:16px}
+.tc-hero b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:clamp(64px,9vw,112px);line-height:.88;letter-spacing:.03em;color:var(--text)}
+.tc-hero b.hl{color:var(--acid-t)}
+.tc-hero-sub{margin-top:14px;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px 28px;align-items:center;text-align:left}
 .hero-grid .lead,.hero-grid .eyebrow,.hero-grid h1{margin-left:0}
 .hero-grid .sticker-row,.hero-grid .hero-cta{justify-content:flex-start}
-.hero-grid .hero-logo{width:min(400px,100%)}
+
 @media(max-width:800px){
   .hero-grid{grid-template-columns:1fr;text-align:center;gap:4px}
   .hero-grid .lead,.hero-grid .eyebrow,.hero-grid h1{margin-left:auto;margin-right:auto}
   .hero-grid .sticker-row,.hero-grid .hero-cta{justify-content:center}
-  .hero-logo,.hero-grid .hero-logo{width:min(176px,56vw)}
+  .tc-hero{grid-template-columns:auto auto;column-gap:14px;align-items:center;justify-content:center;padding:16px 22px;box-shadow:6px 6px 0 var(--pink);margin:6px 0 18px;transform:rotate(-1.5deg)}
+  .tc-hero .tc-badge{grid-row:1/3;width:58px;height:58px;font-size:40px;border-radius:14px;margin:0}
+  .tc-hero b{font-size:clamp(38px,12vw,50px);justify-self:start}
+  .tc-hero-sub{grid-column:1/3}
+  .tc-hero-sub{margin-top:10px;font-size:11px}
   .hero{padding-top:28px;padding-bottom:36px}
   section{padding:64px 22px}
 }
@@ -396,8 +404,7 @@ footer .flink a:hover{text-decoration:underline;color:var(--cyan-t)}
 .links a:hover{box-shadow:0 10px 26px rgba(182,255,26,.16);border-left-color:var(--pink)}
 
 .hero.page{padding:52px 22px 34px;text-align:center}
-.hero.page .emb,.hero-mark img{display:block;width:180px;height:auto;margin:0 auto 10px}
-.hero-mark{width:180px;margin:0 auto 12px}
+.hero-mark{margin:0 auto 4px}
 .hero.page h1{
   font-size:clamp(30px,5.2vw,52px);line-height:1.08;letter-spacing:.02em;
   margin:12px auto 0;color:var(--text);max-width:18em;white-space:normal;display:block
@@ -671,20 +678,9 @@ html[data-theme="light"] .sym:nth-child(3n+1){color:var(--cyan-t)}
 html[data-theme="light"] h2:after,html[data-theme="light"] .hero.page h1:after{box-shadow:3px 3px 0 var(--ink)}
 html[data-theme="light"] .cta h2:after{box-shadow:none}
 
-/* logo: dark sticker badge so the graffiti reads */
-html[data-theme="light"] .brand picture{
-  background:var(--ink);border-radius:12px;padding:3px;box-shadow:2px 2px 0 var(--pink);transform:rotate(-3deg)
-}
-html[data-theme="light"] .brand picture img{width:100%;height:100%}
-html[data-theme="light"] .hero-logo{
-  background:var(--ink);border-radius:28px;padding:14px;border:3px solid var(--ink);
-  box-shadow:8px 8px 0 var(--acid),8px 8px 0 2px var(--ink);transform:rotate(-3deg);filter:none
-}
-html[data-theme="light"] .hero.page .emb,html[data-theme="light"] .hero-mark img{
-  background:var(--ink);border-radius:24px;padding:10px;box-shadow:6px 6px 0 var(--acid),6px 6px 0 2px var(--ink);transform:rotate(-3deg)
-}
-html[data-theme="light"] .hero.page .emb{margin-bottom:18px}
-html[data-theme="light"] .hero-mark img{margin-bottom:18px}
+/* TC badges: ink outline + pink shadow read on cream too */
+html[data-theme="light"] .tc-hero{background:#fff;box-shadow:10px 10px 0 var(--acid),10px 10px 0 2px var(--ink);border-color:var(--ink)}
+html[data-theme="light"] .tc-hero b.hl{color:var(--ink);text-shadow:3px 3px 0 var(--acid)}
 
 /* surfaces */
 html[data-theme="light"] .card,html[data-theme="light"] .step,html[data-theme="light"] .faq details,

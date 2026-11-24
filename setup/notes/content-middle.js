@@ -1,4 +1,4 @@
-/* Math Wrath free notes: Classes 6, 7, 8, 9 and 11. Same format as content.js. */
+/* Taneja Classes free notes: Classes 6, 7, 8, 9 and 11. Same format as content.js. */
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const SUB = "Board-neutral: for students of all boards";
 const packs = [

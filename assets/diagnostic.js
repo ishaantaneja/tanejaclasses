@@ -1,4 +1,4 @@
-/* Math Wrath free diagnostic test. Needs assets/diagnostic-bank.js and assets/leads.js. */
+/* Taneja Classes free diagnostic test. Needs assets/diagnostic-bank.js and assets/leads.js. */
 (() => {
   const D = document, BANK = window.MW_BANK, MW = window.MW || {};
   const app = D.getElementById("dt");
@@ -148,7 +148,7 @@
       : '<span class="dt-chip good">No weak topics in this test. Impressive!</span>';
     const strong = Object.keys(st.per).filter((t) => st.weak.indexOf(t) < 0);
     $("#dt-r-strong").innerHTML = strong.length ? strong.map((t) => '<span class="dt-chip good">' + esc(t) + "</span>").join("") : '<span class="dt-chip">Keep going!</span>';
-    const msg = "Hi Math Wrath! I just took the free diagnostic test. Student: " + name + ", Class " + grade + ", score " + st.score + "/" + n + ". I'd like to book my 2 free demo classes.";
+    const msg = "Hi Taneja Classes! I just took the free diagnostic test. Student: " + name + ", Class " + grade + ", score " + st.score + "/" + n + ". I'd like to book my 2 free demo classes.";
     $("#dt-wa").href = "https://wa.me/919461259259?text=" + encodeURIComponent(msg);
     $("#dt-review").innerHTML = st.b.questions.map((q, i) => {
       const ok = st.ans[i] === q.a, a = st.ans[i];

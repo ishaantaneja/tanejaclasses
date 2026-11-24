@@ -1,4 +1,4 @@
-/* Math Wrath: lead capture + analytics. One file, loaded on every page.
+/* Taneja Classes: lead capture + analytics. One file, loaded on every page.
    SETUP (see setup/SETUP.md): paste your IDs / URL into the three constants below. */
 const LEADS_ENDPOINT = "https://script.google.com/macros/s/AKfycbziengdPzSIEGN3oqzUaJaqRgYwCAthhogjBUlc-Nsmcz_Xj9YXN1suVqNTuH29XseL/exec";            // Google Apps Script web app URL (…/exec). Empty = leads are not sent anywhere.
 const GA4_ID = "G-9YBXJ2QXWZ";        // Google Analytics 4 Measurement ID
@@ -119,7 +119,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
       dlg.innerHTML =
         '<form class="mw-form" novalidate>' +
         '<button type="button" class="mw-x" aria-label="Close">×</button>' +
-        '<div class="eyebrow">Reach out</div><h2 id="ro-h">Talk to Math Wrath</h2>' +
+        '<div class="eyebrow">Reach out</div><h2 id="ro-h">Talk to Taneja Classes</h2>' +
         '<p class="mw-sub">Leave your details and we will get back to you on WhatsApp.</p>' +
         '<label>Your name<input name="name" autocomplete="name" maxlength="80" required></label>' +
         '<label>WhatsApp number<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="98765 43210" maxlength="16" required></label>' +
@@ -130,7 +130,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
         '<input class="mw-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<p class="mw-err" role="alert" hidden></p>' +
         '<button class="btn" type="submit">Send</button>' +
-        '<p class="mw-fine">We use these details only to reply to you about Math Wrath classes.</p>' +
+        '<p class="mw-fine">We use these details only to reply to you about Taneja Classes classes.</p>' +
         "</form>" +
         '<div class="mw-done" hidden><div class="eyebrow">Sent</div><h2>Thanks! We will be in touch</h2><p class="mw-sub">Want a faster answer? Message us on WhatsApp.</p><a class="btn wa" target="_blank" rel="noopener" href="#">Chat on WhatsApp</a></div>';
       D.body.appendChild(dlg);
@@ -155,7 +155,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
         if (v.website) { dlg.close(); return; }
         const lead = { type: "contact", name: v.name.trim(), grade: v.grade, whatsapp: ph, city: v.city.trim(), source: v.source, message: v.message.trim() };
         MW.track("form_submit", { form: "reach_out", source: v.source });
-        const msg = "Hi Math Wrath! I'm " + lead.name + " (Class " + lead.grade + "). " + lead.message;
+        const msg = "Hi Taneja Classes! I'm " + lead.name + " (Class " + lead.grade + "). " + lead.message;
         dlg.querySelector(".mw-done a").href = "https://wa.me/919461259259?text=" + encodeURIComponent(msg);
         if (MW.endpointSet()) {
           MW.sendLead(lead);

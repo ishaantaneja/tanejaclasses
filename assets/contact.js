@@ -1,4 +1,4 @@
-/* Math Wrath Reach out form (on-page). Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
+/* Taneja Classes Reach out form (on-page). Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
 (() => {
   const D = document, MW = window.MW || {};
   const form = D.getElementById("ro-form");
@@ -29,7 +29,7 @@
     const lead = { type: "contact", name, grade, whatsapp: ph, city: v.city.trim(), source: v.source, message: v.message.trim() };
     if (!v.website && MW.sendLead) MW.sendLead(lead);
     track("form_submit", { form: "reach_out", grade, source: v.source });
-    const msg = "Hi Math Wrath! I'm " + name + " (Class " + grade + "). " + lead.message;
+    const msg = "Hi Taneja Classes! I'm " + name + " (Class " + grade + "). " + lead.message;
     D.getElementById("ro-wa").href = "https://wa.me/919461259259?text=" + encodeURIComponent(msg);
     D.getElementById("ro-card").hidden = true;
     const done = D.getElementById("ro-done");

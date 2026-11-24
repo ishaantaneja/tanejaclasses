@@ -1,4 +1,4 @@
-/* Math Wrath free notes: RMO / INMO starter list. Same format as content.js. */
+/* Taneja Classes free notes: RMO / INMO starter list. Same format as content.js. */
 module.exports = [
 {
   slug: "rmo-inmo-starter-list",

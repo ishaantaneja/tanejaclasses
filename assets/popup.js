@@ -1,4 +1,4 @@
-/* Math Wrath pop-up: free Diagnostic Test, free notes, Scholarship Test #1 (walk in, Sat 5 Dec 2026).
+/* Taneja Classes pop-up: free Diagnostic Test, free notes, Scholarship Test #1 (walk in, Sat 5 Dec 2026).
    Shows once per browser session (sessionStorage), on every new visit: after ~25 s on any device,
    or earlier on desktop when the pointer leaves the top of the window. Not shown on the notes page.
    On the diagnostic / scholarship pages that page's own offer is left out. */

@@ -1,4 +1,4 @@
-/* Math Wrath scholarship test registration. Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
+/* Taneja Classes scholarship test registration. Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
 (() => {
   const D = document, MW = window.MW || {};
   const form = D.getElementById("st-form");
@@ -38,7 +38,7 @@
 
     D.getElementById("st-d-name").textContent = name;
     D.getElementById("st-d-grade").textContent = grade;
-    const msg = "Hi Math Wrath! I've registered " + name + " (Class " + grade + ") for Scholarship Test #1 on Saturday 5 December. We'll walk in between 8 AM and 8 PM.";
+    const msg = "Hi Taneja Classes! I've registered " + name + " (Class " + grade + ") for Scholarship Test #1 on Saturday 5 December. We'll walk in between 8 AM and 8 PM.";
     D.getElementById("st-wa").href = "https://wa.me/919461259259?text=" + encodeURIComponent(msg);
     D.getElementById("st-reg").hidden = true;
     const done = D.getElementById("st-done");

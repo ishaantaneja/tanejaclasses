@@ -1,6 +1,6 @@
 /**
- * Math Wrath lead capture: Google Apps Script web app.
- * Paste this whole file into Extensions > Apps Script of your "Math Wrath Leads" Google Sheet,
+ * Taneja Classes lead capture: Google Apps Script web app.
+ * Paste this whole file into Extensions > Apps Script of your leads Google Sheet ("Taneja Classes Leads"; older setups may still call it "Math Wrath Leads"),
  * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
  * See setup/SETUP.md for the click-by-click steps.
  */
@@ -48,5 +48,5 @@ function doPost(e) {
 // Visiting the web app URL in a browser shows this, so you can check the deployment works.
 function doGet() {
   getSheet_();
-  return ContentService.createTextOutput('Math Wrath leads endpoint is running.');
+  return ContentService.createTextOutput('Taneja Classes leads endpoint is running.');
 }

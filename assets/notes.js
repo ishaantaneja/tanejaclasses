@@ -1,4 +1,4 @@
-/* Math Wrath free notes: short lead form, then the PDF downloads. Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
+/* Taneja Classes free notes: short lead form, then the PDF downloads. Needs assets/leads.js (MW.sendLead, MW.track, MW.phone). */
 (() => {
   const D = document, MW = window.MW || {};
   const form = D.getElementById("nt-form");
