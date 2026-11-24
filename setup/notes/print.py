@@ -5,7 +5,7 @@ src, dst = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 FOOT = ('<div style="width:100%;margin:0 12mm;font-family:Inter,sans-serif;font-size:7.5pt;color:#5A5A55;'
         'display:flex;justify-content:space-between;border-top:2px solid #B6FF1A;padding-top:3px">'
         '<span><b style="color:#141414">Taneja Classes</b> · Maths coaching in Raja Park, Jaipur · All boards · '
-        'WhatsApp +91 94612 59259 · ishaantaneja.github.io/mathwrath</span>'
+        'WhatsApp +91 94612 59259 · ishaantaneja.github.io/tanejaclasses</span>'
         '<span style="white-space:nowrap">Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>')
 dst.mkdir(parents=True, exist_ok=True)
 with sync_playwright() as p:

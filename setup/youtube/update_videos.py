@@ -22,7 +22,7 @@ import xml.etree.ElementTree as ET
 
 CHANNEL = "UCKyxmWAax1qH9HOu02pCcxQ"
 YT = "https://www.youtube.com"
-SITE = "https://ishaantaneja.github.io/mathwrath/"
+SITE = "https://ishaantaneja.github.io/tanejaclasses/"
 OUT_JSON = "assets/videos.json"
 CATALOG = "setup/youtube/catalog.json"
 PAGE = "index.html"

@@ -35,7 +35,7 @@ If you ever edit the script: **Deploy > Manage deployments > pencil icon > Versi
 2. Click **Start measuring** (or **Admin > Create > Property** if you already have an account).
 3. Account name: `Taneja Classes`. Click **Next**.
 4. Property name: `Taneja Classes website`, Reporting time zone: **India**, Currency: **Indian Rupee (₹)**. Click **Next**, answer the business questions, click **Create** and accept the terms.
-5. Choose platform: **Web**. Website URL: `ishaantaneja.github.io/mathwrath` (https). Stream name: `Taneja Classes site`. Click **Create stream**.
+5. Choose platform: **Web**. Website URL: `ishaantaneja.github.io/tanejaclasses` (https). Stream name: `Taneja Classes site`. Click **Create stream**.
 6. Copy the **Measurement ID** (looks like `G-AB12CD34EF`). Skip the "install manually" code; the site already has it.
 7. Send the Measurement ID to your bot. It goes in as `const GA4_ID = "G-AB12CD34EF";`
 8. Optional, after a day of data: **Admin > Events**, then mark `whatsapp_click`, `demo_click` and `form_submit` as **key events** (conversions).
@@ -45,7 +45,7 @@ Events the site sends: `whatsapp_click`, `demo_click`, `call_click`, `test_start
 ## 3. Microsoft Clarity (about 3 minutes)
 
 1. Open https://clarity.microsoft.com and sign in (a Google account works).
-2. Click **+ New project**. Name: `Taneja Classes`, Website URL: `https://ishaantaneja.github.io/mathwrath/`, Category: **Education**. Click **Add new project**.
+2. Click **+ New project**. Name: `Taneja Classes`, Website URL: `https://ishaantaneja.github.io/tanejaclasses/`, Category: **Education**. Click **Add new project**.
 3. On the install screen, choose **Install manually** and look for the ID in the code: `clarity.ms/tag/abcd1234ef`. The part after `tag/` (e.g. `abcd1234ef`) is the project ID. It's also under **Settings > Overview > Project ID**.
 4. Send the project ID to your bot. It goes in as `const CLARITY_ID = "abcd1234ef";`
 
@@ -59,8 +59,8 @@ Optional: also add the question to the Google Form itself so direct visitors to 
 
 Add UTM tags to links you share so each lead shows where it came from, for example:
 
-- Instagram bio: `https://ishaantaneja.github.io/mathwrath/free-maths-diagnostic-test/?utm_source=instagram&utm_medium=bio&utm_campaign=free_test`
-- Pamphlet QR code: `https://ishaantaneja.github.io/mathwrath/free-maths-diagnostic-test/?utm_source=pamphlet&utm_medium=qr&utm_campaign=dec2026`
+- Instagram bio: `https://ishaantaneja.github.io/tanejaclasses/free-maths-diagnostic-test/?utm_source=instagram&utm_medium=bio&utm_campaign=free_test`
+- Pamphlet QR code: `https://ishaantaneja.github.io/tanejaclasses/free-maths-diagnostic-test/?utm_source=pamphlet&utm_medium=qr&utm_campaign=dec2026`
 
 The site keeps these values for the whole visit and saves them with the lead.
 
