@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the Taneja Classes YouTube section (the channel itself may still be named Math Wrath) from the channel (no API key needed).
+"""Rebuild the Taneja Classes YouTube section from the channel (no API key needed).
 
 One run does everything:
   1. reads the channel feed, the Videos/Shorts/Playlists tabs and each playlist's feed;

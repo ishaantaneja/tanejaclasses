@@ -44,7 +44,7 @@
     const mark = (n, msg) => { const el = form.elements[n]; el.setAttribute("aria-invalid", "true"); const fe = el.parentNode.querySelector(".dt-fe"); if (fe) fe.textContent = msg; bad.push(n); };
     if ((v.name || "").trim().length < 2) mark("name", "Enter the student's name.");
     if (!ph) mark("whatsapp", "Enter a valid 10-digit Indian mobile number (optional +91).");
-    if (!/^(?:[1-9]|1[0-2])$/.test(v.grade || "")) mark("grade", "Select the student's class.");
+    if (!/^(?:[1-9]|10)$/.test(v.grade || "")) mark("grade", "Select the student's class.");
     if (!NAMES[v.pack]) mark("pack", "Pick a pack.");
     if (bad.length) { err.textContent = "Please fix the highlighted fields."; err.hidden = false; form.elements[bad[0]].focus(); return; }
     err.hidden = true;

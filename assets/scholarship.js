@@ -17,7 +17,7 @@
     const bad = [];
     const mark = (n, msg) => { const el = form.elements[n]; el.setAttribute("aria-invalid", "true"); const fe = el.parentNode.querySelector(".dt-fe"); if (fe) fe.textContent = msg; bad.push(n); };
     if ((v.name || "").trim().length < 2) mark("name", "Enter the student's name.");
-    if (!/^(?:[1-9]|1[0-2])$/.test(v.grade || "")) mark("grade", "Select the student's class.");
+    if (!/^(?:[1-9]|10)$/.test(v.grade || "")) mark("grade", "Select the student's class.");
     if ((v.school || "").trim().length < 2) mark("school", "Enter the student's school.");
     if (!ph) mark("whatsapp", "Enter a valid 10-digit Indian mobile number (optional +91).");
     if ((v.city || "").trim().length < 2) mark("city", "Enter your area.");

@@ -39,10 +39,10 @@
     D.removeEventListener("mouseout", onOut);
     const opts = [];
     if (!onDiag) opts.push(opt("diagnostic", "Free Diagnostic Test",
-      "15–20 minutes, Class 1–12, IIT JEE and Olympiad, any board. Get your score and the topics to work on.",
+      "15–20 minutes, Class 1 to 10, any school board. Get your score and the topics to work on.",
       "Take the Diagnostic Test", "free-maths-diagnostic-test/"));
     opts.push(opt("notes", "Free Notes <span class=\"nw\">NEW</span>",
-      "Free maths notes for Class 1 to 12, JEE and Olympiad. Printable PDFs for all boards.",
+      "Free maths notes for Class 1 to 10. Printable PDFs for any school board.",
       "Get the free notes", "free-maths-notes/", "cy"));
     if (!onSchol) opts.push(opt("scholarship", "Scholarship Test #1",
       "<strong>Walk in on Saturday 5 December 2026, 8 AM–8 PM</strong> at our Raja Park centre. Score 96% or more for a free first month, or 60% and above for 15–70% off. Offline batches only, first month only.",
