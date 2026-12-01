@@ -85,72 +85,10 @@ data=sorted([3,9,4,7,12,5])
 q(B,'Statistics','What is the median of 3, 9, 4, 7, 12 and 5?',[('6',6),('5.5',F(11,2)),('7',7),('6.5',F(13,2))],F(data[2]+data[3],2))
 q(B,'Probability','A fair die is rolled once. What is the probability of getting a prime number?',[('1/2',F(1,2)),('1/3',F(1,3)),('2/3',F(2,3)),('1/6',F(1,6))],F(sum(1 for k in range(1,7) if sp.isprime(k)),6))
 
-# ---------------- Class 11–12 ----------------
-B = 'c1112'
-q(B,'Sets','If n(A) = 20, n(B) = 15 and n(A ∩ B) = 8, what is n(A ∪ B)?',[('27',27),('35',35),('43',43),('23',23)],20+15-8)
-dom = sp.calculus.util.continuous_domain(sp.sqrt(x-3), x, sp.S.Reals)
-q(B,'Functions','What is the domain of f(x) = √(x − 3)?',[('x ≥ 3',sp.Interval(3,sp.oo)),('x > 3',sp.Interval.open(3,sp.oo)),('x ≤ 3',sp.Interval(-sp.oo,3)),('All real numbers',sp.S.Reals)],dom)
-q(B,'Trigonometry','If tan A = 1/2 and tan B = 1/3, where A and B are acute, then A + B = ?',[('π/4',sp.pi/4),('π/3',sp.pi/3),('π/6',sp.pi/6),('π/2',sp.pi/2)],sp.nsimplify(sp.atan(sp.Rational(1,2))+sp.atan(sp.Rational(1,3)),[sp.pi]))
-q(B,'Complex numbers','(2 + 3i)(1 − i) = ?',[('5 + i',5+sp.I),('−1 + i',-1+sp.I),('5 − i',5-sp.I),('−1 − i',-1-sp.I)],sp.expand((2+3*sp.I)*(1-sp.I)))
-q(B,'Permutations and combinations','In how many ways can the letters of the word LEVEL be arranged?',[('30',30),('60',60),('120',120),('20',20)],len(set(permutations('LEVEL'))))
-q(B,'Binomial theorem','What is the coefficient of x³ in (1 + x)⁶?',[('15',15),('20',20),('6',6),('120',120)],sp.Poly(sp.expand((1+x)**6),x).coeff_monomial(x**3))
-q(B,'Sequences and series','What is the 6th term of the GP 2, 6, 18, …?',[('486',486),('1,458',1458),('162',162),('729',729)],2*3**5)
-q(B,'Straight lines','What is the slope of the line through (2, −1) and (5, 8)?',[('3',3),('1/3',F(1,3)),('−3',-3),('7/3',F(7,3))],F(8-(-1),5-2))
-q(B,'Limits','lim (x → 2) of (x² − 4)/(x − 2) = ?',[('4',4),('0',0),('2',2),('Does not exist','dne')],sp.limit((x**2-4)/(x-2),x,2))
-q(B,'Differentiation','If f(x) = x³ − 4x, what is f′(2)?',[('8',8),('0',0),('4',4),('12',12)],sp.diff(x**3-4*x,x).subs(x,2))
-q(B,'Integration','∫₀² 3x² dx = ?',[('8',8),('12',12),('6',6),('4',4)],sp.integrate(3*x**2,(x,0,2)))
-q(B,'Matrices and determinants','What is the determinant of the matrix [[2, 3], [1, 4]]?',[('5',5),('11',11),('−5',-5),('8',8)],sp.Matrix([[2,3],[1,4]]).det())
-q(B,'Probability','Two fair coins are tossed. What is the probability of getting at least one head?',[('3/4',F(3,4)),('1/2',F(1,2)),('1/4',F(1,4)),('2/3',F(2,3))],F(sum(1 for a in 'HT' for b in 'HT' if 'H' in a+b),4))
-q(B,'Vectors','What is the dot product of (1, 2, 3) and (4, −5, 6)?',[('12',12),('32',32),('−12',-12),('0',0)],sp.Matrix([1,2,3]).dot(sp.Matrix([4,-5,6])))
-q(B,'Applications of derivatives','What is the maximum value of f(x) = −x² + 6x + 1?',[('10',10),('9',9),('3',3),('1',1)],sp.maximum(-x**2+6*x+1,x))
-
-# ---------------- IIT JEE ----------------
-B = 'jee'
-al,be = sp.symbols('al be')
-r = sp.solve(x**2-5*x+3,x)
-q(B,'Quadratic equations','If α and β are the roots of x² − 5x + 3 = 0, what is α² + β²?',[('19',19),('25',25),('31',31),('22',22)],sp.simplify(r[0]**2+r[1]**2))
-q(B,'Sequences and series','What is the sum of the infinite GP 1 + 1/3 + 1/9 + …?',[('3/2',F(3,2)),('4/3',F(4,3)),('2',2),('3',3)],sp.summation(sp.Rational(1,3)**sp.Symbol('k'),(sp.Symbol('k'),0,sp.oo)))
-q(B,'Complex numbers','What is the modulus of (3 + 4i)/(1 − i)?',[('5/√2',5/sp.sqrt(2)),('5√2',5*sp.sqrt(2)),('5/2',sp.Rational(5,2)),('7/√2',7/sp.sqrt(2))],sp.simplify(sp.Abs((3+4*sp.I)/(1-sp.I))))
-q(B,'Permutations and combinations','A committee of 3 is chosen from 5 men and 4 women. In how many ways can this be done if it must include at least one woman?',[('74',74),('84',84),('80',80),('64',64)],sum(comb(4,w)*comb(5,3-w) for w in range(1,4)))
-q(B,'Binomial theorem','What is the term independent of x in (x + 1/x)⁶?',[('20',20),('15',15),('6',6),('1',1)],sp.expand((x+1/x)**6).as_coefficients_dict()[1])
-q(B,'Limits','lim (x → 0) of sin(3x)/x = ?',[('3',3),('1',1),('1/3',F(1,3)),('0',0)],sp.limit(sp.sin(3*x)/x,x,0))
-q(B,'Limits','lim (x → 0) of (1 + 2x)^(1/x) = ?',[('e²',sp.E**2),('e',sp.E),('2e',2*sp.E),('1',1)],sp.limit((1+2*x)**(1/x),x,0))
-q(B,'Definite integrals','∫₀^(π/2) sin²x dx = ?',[('π/4',sp.pi/4),('π/2',sp.pi/2),('1/2',sp.Rational(1,2)),('π',sp.pi)],sp.integrate(sp.sin(x)**2,(x,0,sp.pi/2)))
-q(B,'Straight lines','What is the perpendicular distance from (1, 2) to the line 3x + 4y − 1 = 0?',[('2',2),('10',10),('11/5',F(11,5)),('12/5',F(12,5))],sp.Abs(3*1+4*2-1)/sp.sqrt(3**2+4**2))
-q(B,'Conic sections','What is the eccentricity of the ellipse x²/25 + y²/16 = 1?',[('3/5',F(3,5)),('4/5',F(4,5)),('5/3',F(5,3)),('3/4',F(3,4))],sp.sqrt(1-sp.Rational(16,25)))
-A = sp.Matrix([[1,2],[3,4]])
-q(B,'Matrices and determinants','If A = [[1, 2], [3, 4]], what is det(adj A)?',[('−2',-2),('4',4),('2',2),('−4',-4)],A.adjugate().det())
-q(B,'Probability','Two fair dice are rolled. What is the probability that the sum is 7?',[('1/6',F(1,6)),('7/36',F(7,36)),('1/12',F(1,12)),('5/36',F(5,36))],F(sum(1 for a in range(1,7) for b in range(1,7) if a+b==7),36))
-yf = sp.Function('y')
-sol = sp.dsolve(sp.Eq(yf(x).diff(x),yf(x)),yf(x),ics={yf(0):2}).rhs
-q(B,'Differential equations','The solution of dy/dx = y with y(0) = 2 is:',[('y = 2eˣ',2*sp.exp(x)),('y = eˣ + 1',sp.exp(x)+1),('y = 2e⁻ˣ',2*sp.exp(-x)),('y = e²ˣ',sp.exp(2*x))],sol)
-q(B,'Vectors','What is the area of the parallelogram with adjacent sides i + j and j + k?',[('√3',sp.sqrt(3)),('√2',sp.sqrt(2)),('1',1),('3',3)],sp.Matrix([1,1,0]).cross(sp.Matrix([0,1,1])).norm())
-
-# ---------------- Olympiad ----------------
-B = 'oly'
-q(B,'Number theory','What is the last digit of 7²⁰²⁶?',[('9',9),('7',7),('3',3),('1',1)],pow(7,2026,10))
-q(B,'Number theory','What is the remainder when 2¹⁰⁰ is divided by 7?',[('2',2),('1',1),('4',4),('6',6)],pow(2,100,7))
-q(B,'Number theory','How many positive divisors does 360 have?',[('24',24),('20',20),('18',18),('12',12)],sum(1 for k in range(1,361) if 360%k==0))
-q(B,'Counting','How many three-digit numbers are divisible by 7?',[('128',128),('129',129),('142',142),('127',127)],sum(1 for n in range(100,1000) if n%7==0))
-xx = sp.symbols('xx', positive=True)
-xv = sp.solve(xx+1/xx-3,xx)[0]
-q(B,'Algebra','If x + 1/x = 3, what is x² + 1/x²?',[('7',7),('9',9),('11',11),('5',5)],sp.simplify(xv**2+1/xv**2))
-q(B,'Geometry','How many diagonals does a convex decagon (10 sides) have?',[('35',35),('45',45),('40',40),('20',20)],comb(10,2)-10)
-q(B,'Combinatorics','In how many ways can 4 people sit around a round table? (Rotations count as the same.)',[('6',6),('24',24),('12',12),('4',4)],len({min(tuple(p[i:]+p[:i]) for i in range(4)) for p in permutations('ABCD')}))
-q(B,'Logic','What is the smallest number of people in a group that guarantees at least two were born in the same month?',[('13',13),('12',12),('24',24),('366',366)],12+1)
-q(B,'Number theory','What is the HCF of 252 and 198?',[('18',18),('6',6),('36',36),('9',9)],gcd(252,198))
-q(B,'Sequences','What is the sum of the first 20 odd numbers?',[('400',400),('420',420),('380',380),('210',210)],sum(2*k+1 for k in range(20)))
-q(B,'Number theory','How many zeros are there at the end of 100! (100 factorial)?',[('24',24),('20',20),('25',25),('10',10)],len(str(factorial(100)))-len(str(factorial(100)).rstrip('0')))
-q(B,'Algebra','If a + b = 7 and ab = 12, what is a³ + b³?',[('91',91),('343',343),('127',127),('37',37)],[a**3+b**3 for a in range(-20,21) for b in range(-20,21) if a+b==7 and a*b==12][0])
-q(B,'Probability','A number is picked at random from 1 to 100. What is the probability that it is a perfect square?',[('1/10',F(1,10)),('1/5',F(1,5)),('1/100',F(1,100)),('9/100',F(9,100))],F(sum(1 for n in range(1,101) if math.isqrt(n)**2==n),100))
-
 BANDS = {
  'c15':  dict(label='Class 1–5',  minutes=15, grades=['1','2','3','4','5'], blurb='Numbers, operations, fractions, time, money, measurement and shapes. It starts easy and gets harder as you go.'),
  'c68':  dict(label='Class 6–8',  minutes=20, grades=['6','7','8'], blurb='Integers, fractions and decimals, ratio and percentages, algebra, exponents, geometry and data.'),
  'c910': dict(label='Class 9–10', minutes=20, grades=['9','10'], blurb='Number systems, polynomials, equations, AP, coordinate geometry, trigonometry, mensuration, statistics and probability.'),
- 'c1112':dict(label='Class 11–12',minutes=20, grades=['11','12'], blurb='Sets, functions, trigonometry, complex numbers, P&C, binomial, calculus, matrices, vectors and probability.'),
- 'jee':  dict(label='IIT JEE',    minutes=20, grades=['11','12','12 (passed)'], blurb='JEE-style questions on algebra, calculus, coordinate geometry, matrices, vectors and probability.'),
- 'oly':  dict(label='Olympiad',   minutes=20, grades=['5','6','7','8','9','10','11','12'], blurb='Olympiad-style number theory, counting, algebra, geometry and logic. Expect to think, not just calculate.'),
 }
 
 def same(a, b):

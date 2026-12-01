@@ -115,7 +115,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
       dlg = D.createElement("dialog");
       dlg.className = "mw-modal";
       dlg.setAttribute("aria-labelledby", "ro-h");
-      const grades = ["1","2","3","4","5","6","7","8","9","10","11","12","12 (passed)"];
+      const grades = ["1","2","3","4","5","6","7","8","9","10"];
       dlg.innerHTML =
         '<form class="mw-form" novalidate>' +
         '<button type="button" class="mw-x" aria-label="Close">×</button>' +

@@ -1,6 +1,6 @@
 /**
  * Taneja Classes lead capture: Google Apps Script web app.
- * Paste this whole file into Extensions > Apps Script of your leads Google Sheet ("Taneja Classes Leads"; older setups may still call it "Math Wrath Leads"),
+ * Paste this whole file into Extensions > Apps Script of your leads Google Sheet ("Taneja Classes Leads"),
  * then Deploy > New deployment > Web app (Execute as: Me, Who has access: Anyone).
  * See setup/SETUP.md for the click-by-click steps.
  */

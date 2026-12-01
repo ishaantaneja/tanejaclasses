@@ -1,4 +1,4 @@
-/* Taneja Classes free notes: Classes 6, 7, 8, 9 and 11. Same format as content.js. */
+/* Taneja Classes free notes: Classes 6, 7, 8 and 9. Same format as content.js. */
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const SUB = "Board-neutral: for students of all boards";
 const packs = [
@@ -225,77 +225,8 @@ const packs = [
       ["Probability", "$P(E) = \\frac{\\text{number of favourable outcomes}}{\\text{total number of equally likely outcomes}}$; $P(E) + P(\\text{not }E) = 1$"]
     ]}
   ]
-},
-{
-  slug: "class-11-maths-notes",
-  title: "Class 11 Maths Notes",
-  sub: "Key formulas, results and worked examples for Class 11 mathematics. " + SUB,
-  check: false,
-  sections: [
-    { h: "Sets, relations and functions", items: [
-      ["Union", "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$"],
-      ["De Morgan's laws", "$(A \\cup B)' = A' \\cap B'$, $(A \\cap B)' = A' \\cup B'$"],
-      ["Power set and products", "A set with $n$ elements has $2^n$ subsets; $n(A \\times B) = n(A)\\,n(B)$"],
-      ["Function", "A relation where every element of the domain has exactly one image"]
-    ]},
-    { h: "Trigonometry", items: [
-      ["Radians", "$\\pi \\text{ rad} = 180^\\circ$; arc length $l = r\\theta$ ($\\theta$ in radians)"],
-      ["Signs", "Quadrant I: all positive; II: $\\sin$; III: $\\tan$; IV: $\\cos$"],
-      ["Compound angles", "$\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B$\n$\\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B$\n$\\tan(A \\pm B) = \\dfrac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}$"],
-      ["Example", "$\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ) = \\dfrac{\\sqrt{3} + 1}{2\\sqrt{2}}$"],
-      ["Double angles", "$\\sin 2A = 2\\sin A\\cos A$\n$\\cos 2A = \\cos^2A - \\sin^2A = 1 - 2\\sin^2A = 2\\cos^2A - 1$\n$\\tan 2A = \\dfrac{2\\tan A}{1 - \\tan^2A}$"],
-      ["Triple angles", "$\\sin 3A = 3\\sin A - 4\\sin^3A$, $\\cos 3A = 4\\cos^3A - 3\\cos A$"]
-    ]},
-    { h: "Complex numbers", items: [
-      ["Basics", "$i^2 = -1$; $z = a + ib$, $\\bar{z} = a - ib$, $|z| = \\sqrt{a^2 + b^2}$, $z\\bar{z} = |z|^2$"],
-      ["Example", "$(2 + 3i)(1 - i) = 2 - 2i + 3i - 3i^2 = 5 + i$"],
-      ["Polar form", "$z = r(\\cos\\theta + i\\sin\\theta)$, $r = |z|$, $\\theta = \\arg z$"],
-      ["Quadratics", "If $b^2 - 4ac < 0$, the roots of $ax^2 + bx + c = 0$ are $\\dfrac{-b \\pm i\\sqrt{4ac - b^2}}{2a}$"]
-    ]},
-    { h: "Linear inequalities", items: [
-      ["Rule", "Multiplying or dividing both sides by a negative number reverses the inequality: $-2x > 6 \\Rightarrow x < -3$"]
-    ]},
-    { h: "Permutations and combinations", items: [
-      ["Formulas", "${}^nP_r = \\dfrac{n!}{(n-r)!}$, ${}^nC_r = \\dfrac{n!}{r!\\,(n-r)!}$, ${}^nC_r = {}^nC_{n-r}$"],
-      ["Examples", "${}^5P_2 = 20$, ${}^5C_2 = 10$"],
-      ["Repeated objects", "Arrangements of LEVEL (L and E each twice): $\\dfrac{5!}{2!\\,2!} = 30$"]
-    ]},
-    { h: "Binomial theorem", items: [
-      ["Expansion", "$(a + b)^n = \\sum_{r=0}^{n} {}^nC_r\\,a^{n-r}b^r$; general term $T_{r+1} = {}^nC_r\\,a^{n-r}b^r$"],
-      ["Example", "$(x + 1)^4 = x^4 + 4x^3 + 6x^2 + 4x + 1$"]
-    ]},
-    { h: "Sequences and series", items: [
-      ["AP", "$a_n = a + (n-1)d$, $S_n = \\frac{n}{2}[2a + (n-1)d]$; arithmetic mean of $a, b$ is $\\frac{a+b}{2}$"],
-      ["GP", "$a_n = ar^{n-1}$, $S_n = \\dfrac{a(r^n - 1)}{r - 1}$ ($r \\ne 1$), $S_\\infty = \\dfrac{a}{1 - r}$ ($|r| < 1$); geometric mean of $a, b > 0$ is $\\sqrt{ab}$"],
-      ["Example", "$1 + \\frac{1}{2} + \\frac{1}{4} + \\cdots = \\dfrac{1}{1 - \\frac{1}{2}} = 2$"]
-    ]},
-    { h: "Straight lines", items: [
-      ["Forms", "Point-slope: $y - y_1 = m(x - x_1)$. Slope-intercept: $y = mx + c$. Intercept: $\\frac{x}{a} + \\frac{y}{b} = 1$"],
-      ["Parallel and perpendicular", "Parallel: $m_1 = m_2$. Perpendicular: $m_1m_2 = -1$"],
-      ["Distances", "Point to line: $\\dfrac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}}$. Between parallel lines $ax + by + c_1 = 0$, $ax + by + c_2 = 0$: $\\dfrac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$"]
-    ]},
-    { h: "Conic sections", items: [
-      ["Circle", "$(x - h)^2 + (y - k)^2 = r^2$"],
-      ["Parabola $y^2 = 4ax$", "Focus $(a, 0)$, directrix $x = -a$, latus rectum $4a$"],
-      ["Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, $a > b$", "$c^2 = a^2 - b^2$, $e = \\frac{c}{a} < 1$, foci $(\\pm c, 0)$"],
-      ["Hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$", "$c^2 = a^2 + b^2$, $e = \\frac{c}{a} > 1$, foci $(\\pm c, 0)$"]
-    ]},
-    { h: "Three-dimensional geometry", items: [
-      ["Distance", "$\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$"]
-    ]},
-    { h: "Limits and derivatives", items: [
-      ["Standard limits", "$\\lim_{x \\to 0}\\dfrac{\\sin x}{x} = 1$, $\\lim_{x \\to a}\\dfrac{x^n - a^n}{x - a} = na^{n-1}$"],
-      ["First principles", "$f'(x) = \\lim_{h \\to 0}\\dfrac{f(x + h) - f(x)}{h}$"],
-      ["Rules", "$\\frac{d}{dx}x^n = nx^{n-1}$, $\\frac{d}{dx}\\sin x = \\cos x$, $\\frac{d}{dx}\\cos x = -\\sin x$; $(uv)' = u'v + uv'$, $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$"]
-    ]},
-    { h: "Statistics and probability", items: [
-      ["Mean deviation about the mean", "$\\dfrac{\\sum|x_i - \\bar{x}|}{n}$"],
-      ["Variance and standard deviation", "$\\sigma^2 = \\dfrac{\\sum(x_i - \\bar{x})^2}{n}$, $\\sigma = \\sqrt{\\sigma^2}$"],
-      ["Example", "2, 4, 4, 4, 5, 5, 7, 9: mean $5$, $\\sigma^2 = \\frac{32}{8} = 4$, $\\sigma = 2$"],
-      ["Probability", "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$; $P(\\text{not }A) = 1 - P(A)$"]
-    ]}
-  ]
 }
+
 ];
 // wide tables (more than 3 columns) go last so the two-column text flows without gaps
 const wide = (sec) => !!(sec.table && sec.table.head.length > 3);

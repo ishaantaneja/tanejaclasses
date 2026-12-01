@@ -1,6 +1,6 @@
 # Taneja Classes lead capture: one-time setup
 
-The business is now **Taneja Classes** (formerly Math Wrath). Anything you already created under the old name (the Leads sheet, its Apps Script project, the GA4 account/property, the Clarity project, the Google Form) keeps working as it is; rename each one in its own app whenever you like. Nothing on the site depends on those names.
+The business is **Taneja Classes**. Anything you already created (the Leads sheet, its Apps Script project, the GA4 account/property, the Clarity project, the Google Form) keeps working as it is. Nothing on the site depends on the names of those tools.
 
 Everything on the site already works without this setup: the free test shows the score and the WhatsApp button works. These steps switch on (1) saving every lead to a Google Sheet, (2) Google Analytics 4 and (3) Microsoft Clarity. All three IDs go into one file: `assets/leads.js` (top three lines).
 
