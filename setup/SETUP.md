@@ -53,7 +53,7 @@ Events the site sends: `whatsapp_click`, `demo_click`, `call_click`, `test_start
 
 The site's Reach out button now opens a short form on the page itself, which includes "How did you hear about us?". Until the Sheet URL is set, pressing Send opens your existing Google Form (titled "Taneja Classes: Contact Us" unless you rename it) with the details already filled in, and the visitor taps Submit there. Once `LEADS_ENDPOINT` is set, Reach out enquiries go straight to the Leads sheet as `type = contact`.
 
-Optional: also add the question to the Google Form itself so direct visitors to the form are asked too: open the form in https://docs.google.com/forms, click **+ (Add question)**, type `How did you hear about us?`, choose **Multiple choice**, and add: Google search, Google Maps, Instagram, YouTube, WhatsApp, Pamphlet/QR, Friend, Other.
+Optional: also add the question to the Google Form itself so direct visitors to the form are asked too: open the form in https://docs.google.com/forms, click **+ (Add question)**, type `How did you hear about us?`, choose **Multiple choice**, and add: Google search, Google Maps, Instagram, WhatsApp, Pamphlet/QR, Friend, Other.
 
 ## 5. Tracking campaigns with UTM links
 
