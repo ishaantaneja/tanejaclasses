@@ -1,13 +1,13 @@
-/* Taneja Classes pop-up: free Diagnostic Test, free notes, Scholarship Test #1 (walk in, Sat 5 Dec 2026).
+/* Taneja Classes pop-up: free Diagnostic Test and free notes.
    Shows once per browser session (sessionStorage), on every new visit: after ~25 s on any device,
    or earlier on desktop when the pointer leaves the top of the window. Not shown on the notes page.
-   On the diagnostic / scholarship pages that page's own offer is left out. */
+   On the diagnostic page that page's own offer is left out. */
 (() => {
   const W = window, D = document;
   if (!W.HTMLDialogElement) return;
   const path = location.pathname;
   if (/free-maths-notes/.test(path)) return;
-  const onDiag = /free-maths-diagnostic-test/.test(path), onSchol = /scholarship-test/.test(path);
+  const onDiag = /free-maths-diagnostic-test/.test(path);
   const KEY = "mw_pop_seen";
   const ss = (() => { try { return W.sessionStorage; } catch (e) { return null; } })();
   if (ss && ss.getItem(KEY)) return;
@@ -44,9 +44,6 @@
     opts.push(opt("notes", "Free Notes <span class=\"nw\">NEW</span>",
       "Free maths notes for Class 1 to 10. Printable PDFs for any school board.",
       "Get the free notes", "free-maths-notes/", "cy"));
-    if (!onSchol) opts.push(opt("scholarship", "Scholarship Test #1",
-      "<strong>Walk in on Saturday 5 December 2026, 8 AM–8 PM</strong> at our Raja Park centre. Score 96% or more for a free first month, or 60% and above for 15–70% off. Offline batches only, first month only.",
-      "Register free", "scholarship-test/", "alt"));
     const dlg = D.createElement("dialog");
     dlg.className = "mw-modal mw-pop";
     dlg.setAttribute("aria-labelledby", "pop-h");

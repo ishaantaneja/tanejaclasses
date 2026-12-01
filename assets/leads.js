@@ -104,7 +104,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
 
   /* ---------- Reach out: on-site form (adds "How did you hear about us?") ---------- */
   const GFORM = "https://docs.google.com/forms/d/e/1FAIpQLScA9elQnKEQC1MYClhgSs9lyoP5xDvq6KMOad0sxB_Rs0lwLQ/viewform";
-  const SOURCES = ["Google search", "Google Maps", "Instagram", "YouTube", "WhatsApp", "Pamphlet/QR", "Friend", "Other"];
+  const SOURCES = ["Google search", "Google Maps", "Instagram", "WhatsApp", "Pamphlet/QR", "Friend", "Other"];
   MW.SOURCES = SOURCES;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   MW.esc = esc;
@@ -126,7 +126,7 @@ const CLARITY_ID = "CLARITY_ID";      // Microsoft Clarity project ID
         '<label>Student class<select name="grade" required><option value="">Select class</option>' + grades.map((g) => '<option value="' + g + '">Class ' + g + "</option>").join("") + "</select></label>" +
         '<label>City / area<input name="city" autocomplete="address-level2" placeholder="e.g. Raja Park, Jaipur" maxlength="80" required></label>' +
         '<label>How did you hear about us?<select name="source" required><option value="">Select one</option>' + SOURCES.map((s) => '<option>' + s + "</option>").join("") + "</select></label>" +
-        '<label>Message<textarea name="message" rows="3" maxlength="800" placeholder="Batches, free demos, the scholarship test, anything" required></textarea></label>' +
+        '<label>Message<textarea name="message" rows="3" maxlength="800" placeholder="Batches, free demos, fees, anything" required></textarea></label>' +
         '<input class="mw-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<p class="mw-err" role="alert" hidden></p>' +
         '<button class="btn" type="submit">Send</button>' +
